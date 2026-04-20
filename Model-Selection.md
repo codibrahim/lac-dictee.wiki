@@ -1,0 +1,60 @@
+# Model Selection
+
+> Full rationale: [docs/architecture/model-selection.md](https://github.com/codibrahim/lac-dictee/blob/main/docs/architecture/model-selection.md)
+
+---
+
+## OCR
+
+**Current:** pytesseract (Sprint 1)  
+**Planned:** Claude Vision API (Sprint 2)
+
+### olmOCR-bench Top Models (Apr 2026)
+
+| Rank | Model | Score |
+|------|-------|-------|
+| 1 | Infinity-Parser2-Pro | 86.7 |
+| 2 | chandra-ocr-2 | 85.9 |
+| 3 | dots.mocr | 83.9 |
+| 7 | Falcon-OCR | 80.3 |
+| — | pytesseract (est.) | ~55–65 |
+
+Source: [Benchmark Leaderboard Race](https://huggingface.co/spaces/davanstrien/benchmark-race)
+
+Modern vision LLMs outperform rule-based OCR engines by 20–30 points on document understanding. For handwritten text, the gap is even larger.
+
+**→ Claude Vision chosen** because it is already integrated (no extra API key), handles French accents natively, and eliminates the system `tesseract` dependency.
+
+---
+
+## LLM
+
+**Selected: Claude claude-sonnet-4-6 (Anthropic)**
+
+| Model | French | JSON | Cost/correction | Notes |
+|-------|--------|------|-----------------|-------|
+| **claude-sonnet-4-6** | ✅ Excellent | ✅ Excellent | ~$0.003 | **Selected** |
+| GPT-4o | ✅ Excellent | ✅ Good | ~$0.003 | Comparable, 2nd API key |
+| claude-haiku-4-5 | ✅ Good | ✅ Good | ~$0.0005 | Fallback |
+| GPT-4o-mini | ⚠️ OK | ⚠️ Verbose | ~$0.0002 | Demo risk |
+
+**Why Claude over GPT-4o:**
+- Already integrated — no second billing account
+- More consistent structured JSON output
+- Prompt caching: system prompt cached → ~80% cost reduction for repeated corrections
+- Better nuanced French grammar understanding
+
+**Why not RAG:**
+The dictation library is a small fixed dataset. Simple JSON dropdown is sufficient. No vector database overhead needed.
+
+---
+
+## Cost Estimate
+
+| Volume | Model | Cost/day |
+|--------|-------|----------|
+| 50 corrections | claude-sonnet-4-6 | ~$0.15 |
+| 200 corrections | claude-sonnet-4-6 | ~$0.60 |
+| 50 corrections | claude-haiku-4-5 | ~$0.025 |
+
+At freemium MVP scale (10 free/month × 100 teachers): **~$0.03/month**
