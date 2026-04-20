@@ -1,1 +1,34 @@
-Welcome to the lac-dictee wiki!
+# LacDictée Wiki
+
+Welcome to the LacDictée project documentation.
+
+## What is LacDictée?
+
+LacDictée automates French dictation (dictée) correction for teachers. Instead of manually checking each student's handwritten work, the teacher uploads a photo — the system reads it with OCR and uses Claude AI to generate a detailed error report.
+
+## Project Info
+
+| | |
+|---|---|
+| Start date | 2026-04-20 |
+| Stack | Python, Streamlit, pytesseract, Claude API |
+| Target users | French language teachers (primary school) |
+| Language | French (Français) |
+| Inspiration | [DiktatMeister](https://diktatmeister.de) |
+
+## Sprints
+
+| Sprint | Dates | Goal |
+|--------|-------|------|
+| Sprint 1 | Apr 20 – Apr 27 | Working MVP: upload → OCR → AI correction → report |
+| Sprint 2 | Apr 28 – May 4 | PDF export + multi-student support |
+| Sprint 3 | May 5 – May 11 | Teacher dashboard + dictation library |
+
+## Pages
+
+- [Architecture](Architecture)
+- [Sprint 1](Sprint-1)
+- [Sprint 2](Sprint-2)
+- [Sprint 3](Sprint-3)
+- [Setup Guide](Setup-Guide)
+- [Workflow](Workflow)
