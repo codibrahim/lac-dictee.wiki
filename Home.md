@@ -24,9 +24,16 @@ LacDictée automates French dictation (dictée) correction for teachers. Instead
 | Sprint 2 | Apr 28 – May 4 | PDF export + multi-student support |
 | Sprint 3 | May 5 – May 11 | Teacher dashboard + dictation library |
 
+## Architecture
+
+**[→ Interactive HLD Diagram (GitHub Pages)](https://codibrahim.github.io/lac-dictee/docs/architecture/hld-visual.html)**
+
+System flow, model selection, sprint roadmap, security model — all in one visual page.
+
 ## Pages
 
 - [Architecture](Architecture)
+- [Model Selection](Model-Selection)
 - [Sprint 1](Sprint-1)
 - [Sprint 2](Sprint-2)
 - [Sprint 3](Sprint-3)
