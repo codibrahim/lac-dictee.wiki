@@ -120,3 +120,74 @@ lac-dictee/
 - `.env` excluded by `.gitignore` — never committed
 - Student photos processed in memory — not persisted
 - No PII stored (student names optional)
+
+---
+
+## Sprint 3 — System Architecture (HLD)
+
+> Full system: Teacher dashboard · Dictation library · Multi-student · PDF export · Claude Vision OCR
+
+```mermaid
+flowchart TD
+    Teacher["🧑‍🏫 Teacher\n(Browser)"]
+
+    subgraph UI["Streamlit UI — app.py"]
+        Upload["📷 Upload Photo"]
+        EditText["✏️ Edit OCR Text"]
+        RefText["📝 Reference Text"]
+        Dashboard["📊 Teacher Dashboard"]
+        Library["📚 Dictation Library"]
+        MultiStudent["👥 Multi-Student View"]
+    end
+
+    subgraph AILayer["AI Layer — Anthropic"]
+        Vision["Claude Vision API\nOCR · French handwriting"]
+        Engine["Claude Sonnet 4.6\nCorrection Engine\nerror type · score · explanation"]
+    end
+
+    subgraph StorageLayer["Storage"]
+        SQLite["SQLite DB\nsessions · students · corrections"]
+        DataLib["data/samples/\nA1 · A2 · B1 · B2"]
+        PDF["fpdf2\nPDF Report"]
+    end
+
+    Teacher -->|upload photo| Upload
+    Upload -->|image bytes| Vision
+    Vision -->|extracted text| EditText
+    EditText -->|student_text| Engine
+    RefText -->|correct_text| Engine
+    Library -->|select text| RefText
+    DataLib -->|reference texts| Library
+
+    Engine -->|CorrectionResult| Dashboard
+    Engine -->|CorrectionResult| MultiStudent
+    Engine -->|CorrectionResult| SQLite
+    Engine -->|CorrectionResult| PDF
+
+    SQLite -->|history| Dashboard
+    PDF -->|download| Teacher
+    Dashboard -->|view| Teacher
+    MultiStudent -->|view| Teacher
+```
+
+### Component Responsibilities
+
+| Component | File | Role |
+|-----------|------|------|
+| Streamlit UI | `app.py` | Entry point, all user interactions |
+| Claude Vision | Anthropic API | OCR — reads French handwriting from photo |
+| Correction Engine | `src/correction.py` | Compares student vs reference, classifies errors |
+| Dictation Library | `src/library.py` | Loads and filters A1–B2 sample texts |
+| Session Storage | `src/storage.py` | Persists corrections to SQLite |
+| PDF Export | `src/pdf_export.py` | Generates downloadable error report |
+| Teacher Dashboard | `app.py` (tab) | History, statistics, multi-student view |
+
+### Data Flow Summary
+
+```
+Photo → Claude Vision → OCR text → Correction Engine → Error Report
+                                 ↑
+                    Reference text (Library or manual input)
+                                                        ↓
+                                          SQLite · PDF · Dashboard
+```
