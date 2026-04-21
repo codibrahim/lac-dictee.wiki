@@ -110,7 +110,7 @@
 
 | Role | Person | Commitment |
 |------|--------|-----------|
-| Product / Dev / Design | Ibrahim Ulucan | Full-time (bootcamp) |
+| Product / Dev / Design | Ibrahim | Full-time (bootcamp) |
 | Mentor / Advisor | Powercoders coaches | Weekly |
 
 **Post-bootcamp structure (planned):**
