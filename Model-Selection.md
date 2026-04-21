@@ -19,8 +19,11 @@
 | 7 | Falcon-OCR | 80.3 |
 | — | pytesseract (est.) | ~55–65 |
 
+<img width="1000" height="778" alt="OCR_model_huggingface" src="https://github.com/user-attachments/assets/6f585f99-2903-4d7c-9665-c1478a2750f8" />
+
 Source: [Benchmark Leaderboard Race](https://huggingface.co/spaces/davanstrien/benchmark-race)
 
+---
 Modern vision LLMs outperform rule-based OCR engines by 20–30 points on document understanding. For handwritten text, the gap is even larger.
 
 **→ Claude Vision chosen** because it is already integrated (no extra API key), handles French accents natively, and eliminates the system `tesseract` dependency.
