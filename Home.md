@@ -8,7 +8,6 @@ LacDictée automates French dictation (dictée) correction for teachers. Instead
 
 ## Project Info
 
-| | |
 |---|---|
 | Start date | 2026-04-20 |
 | Stack | Python, Streamlit, pytesseract, Claude API |
