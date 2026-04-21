@@ -191,3 +191,76 @@ Photo → Claude Vision → OCR text → Correction Engine → Error Report
                                                         ↓
                                           SQLite · PDF · Dashboard
 ```
+
+---
+
+## UML — Class Diagram
+
+> Reflects the current codebase (`src/ocr.py`, `src/correction.py`, `app.py`).
+
+```mermaid
+classDiagram
+    class OCRResult {
+        +str text
+        +float confidence
+        +str warning
+    }
+
+    class DictationError {
+        +str wrong
+        +str correct
+        +str type
+        +str explanation
+    }
+
+    class CorrectionResult {
+        +int score
+        +int total_words
+        +List~DictationError~ errors
+        +int error_count
+        +dict errors_by_type
+    }
+
+    class OCRModule {
+        <<src/ocr.py>>
+        +preprocess_image(image) Image
+        +extract_text_from_image(file) OCRResult
+    }
+
+    class CorrectionEngine {
+        <<src/correction.py>>
+        -Anthropic _client
+        -str _SYSTEM_PROMPT
+        +correct_dictation(student_text, correct_text) CorrectionResult
+    }
+
+    class StreamlitApp {
+        <<app.py>>
+        +file_uploader()
+        +text_area()
+        +button()
+    }
+
+    class AnthropicAPI {
+        <<external>>
+        +claude-sonnet-4-6
+        +messages.create()
+    }
+
+    OCRModule ..> OCRResult : returns
+    CorrectionEngine ..> CorrectionResult : returns
+    CorrectionResult "1" *-- "0..*" DictationError : contains
+    StreamlitApp --> OCRModule : calls
+    StreamlitApp --> CorrectionEngine : calls
+    CorrectionEngine --> AnthropicAPI : HTTP request
+```
+
+### Error Types
+
+| Type | Description | Example |
+|------|-------------|---------|
+| `spelling` | Wrong letters | `maision` → `maison` |
+| `grammar` | Wrong verb form or agreement | `ils mange` → `ils mangent` |
+| `accent` | Missing or wrong accent | `eleve` → `élève` |
+| `missing_word` | Student skipped a word | — → `le` |
+| `extra_word` | Student added a word | `le le` → `le` |
