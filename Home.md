@@ -13,6 +13,7 @@ LacDictée automates French dictation (dictée) correction for teachers. Instead
 | Stack | Python, Streamlit, pytesseract, Claude API |
 | Target users | French language teachers (primary school) |
 | Language | French (Français) |
+| Inspiration | [DiktatMeister](https://diktatmeister.de) |
 
 ## Sprints
 
