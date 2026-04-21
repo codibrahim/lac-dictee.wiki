@@ -8,12 +8,9 @@ LacDictée automates French dictation (dictée) correction for teachers. Instead
 
 ## Project Info
 
-|---|---|
-| Start date | 2026-04-20 |
 | Stack | Python, Streamlit, pytesseract, Claude API |
 | Target users | French language teachers (primary school) |
 | Language | French (Français) |
-| Inspiration | [DiktatMeister](https://diktatmeister.de) |
 
 ## Sprints
 
