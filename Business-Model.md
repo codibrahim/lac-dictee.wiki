@@ -15,16 +15,18 @@
 
 ## Key Numbers
 
-| Metric | Value |
-|--------|-------|
-| Time saved per class | 43 min/correction |
-| Time saved per teacher/year | ~70 hours |
-| OCR accuracy (Claude Vision) | ~85% |
-| API cost per correction | ~CHF 0.02–0.05 |
-| Gross margin (Pro tier) | ~94% |
-| Target pilot schools (Phase 1) | 5 schools · 50 teachers |
-| MRR at 12 months | CHF 1,347 |
-| MRR at 24 months | CHF 6,580 |
+| Metric | Value | Source |
+|--------|-------|--------|
+| Time saved per class | ~43 min/correction | EdWeek Research Center, 2022 |
+| Teacher grading time | ~5 hours/week | [EdWeek Research Center (2022)](https://www.edweek.org/teaching-learning/how-teachers-spend-their-time-a-breakdown/2022/04) |
+| Teachers in Switzerland (obligatory school) | 74,501 | [Swiss FSO](https://www.bfs.admin.ch/bfs/en/home/statistics/education-science.html) |
+| Teachers in Romandy (~25% of CH) | ~18,600 | Derived from Swiss FSO data |
+| Teachers in France (primary) | 367,500 | [INSEE / MEN 2024–2025](https://www.insee.fr/fr/statistiques/2012662) |
+| API cost per correction | ~CHF 0.02–0.05 | Anthropic pricing (claude-sonnet-4-6) |
+| Gross margin (Pro tier) | ~94% | Internal estimate |
+| Target pilot schools (Phase 1) | 5 schools · 50 teachers | Internal plan |
+| MRR at 12 months | CHF 1,347 | Internal projection |
+| MRR at 24 months | CHF 6,580 | Internal projection |
 
 ---
 
@@ -85,9 +87,11 @@
 
 | Segment | Count |
 |---------|-------|
-| Primary school teachers | ~320,000 |
+| Primary school teachers | 367,500 |
 | Secondary school teachers | ~390,000 |
-| **Total France target** | **~710,000 teachers** |
+| **Total France target** | **~757,500 teachers** |
+
+> Sources: [INSEE — Enseignants 2024–2025](https://www.insee.fr/fr/statistiques/2012662) · [MEN — L'éducation nationale en chiffres 2024](https://www.education.gouv.fr/depp/l-education-nationale-en-chiffres-edition-2024-414935)
 
 **Market sizing (Romandy only — conservative):**
 - Addressable: 20,000 teachers
@@ -240,3 +244,51 @@ Scores: 1 (weak) → 5 (strong)
 | **External** | Opportunities: **21/25** | Threats: **16/25** |
 
 **Overall position: Strong** — high strengths + high opportunities, manageable weaknesses and threats.
+
+---
+
+## Visualisations
+
+### Revenue Growth Projection (MRR)
+
+```mermaid
+xychart-beta
+    title "Monthly Recurring Revenue — CHF"
+    x-axis ["Month 0", "Month 6", "Month 12", "Month 18", "Month 24"]
+    y-axis "MRR (CHF)" 0 --> 7000
+    bar [0, 180, 1347, 3500, 6580]
+    line [0, 180, 1347, 3500, 6580]
+```
+
+### Market Size — French-speaking Teachers
+
+```mermaid
+xychart-beta
+    title "Addressable Market (teachers)"
+    x-axis ["Romandy (CH)", "France (primary)", "Total target"]
+    y-axis "Number of teachers" 0 --> 800000
+    bar [18600, 367500, 386100]
+```
+
+### SWOT Score Overview
+
+```mermaid
+xychart-beta
+    title "SWOT Scores (out of 25)"
+    x-axis ["Strengths", "Weaknesses", "Opportunities", "Threats"]
+    y-axis "Score / 25" 0 --> 25
+    bar [22, 13, 21, 16]
+```
+
+---
+
+## Official References
+
+| Data point | Source | Year |
+|-----------|--------|------|
+| Swiss teacher count (obligatory school) | [Swiss Federal Statistical Office (FSO)](https://www.bfs.admin.ch/bfs/en/home/statistics/education-science.html) | 2008/09 (latest published) |
+| France primary school teachers | [INSEE — Enseignants du premier degré](https://www.insee.fr/fr/statistiques/2012662) | 2024–2025 |
+| France education statistics | [MEN — L'éducation nationale en chiffres 2024](https://www.education.gouv.fr/depp/l-education-nationale-en-chiffres-edition-2024-414935) | 2024 |
+| Teacher grading time (~5h/week) | [EdWeek Research Center](https://www.edweek.org/teaching-learning/how-teachers-spend-their-time-a-breakdown/2022/04) | 2022 |
+| OECD teacher workload | [OECD — Making the most of teachers' time](https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/01/making-the-most-of-teachers-time_e0e7a8ec/d005c027-en.pdf) | 2021 |
+| Swiss teacher shortage projection | [SWI swissinfo.ch](https://www.swissinfo.ch/eng/demographics/fewer-primary-school-teachers-will-be-needed/90138343) | 2024 |
