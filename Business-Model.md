@@ -72,6 +72,16 @@
 
 ---
 
+## Market Map
+
+> Static overview — Suisse Romande highlighted in purple.
+
+![Suisse Romande Map](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/maps/suisse-romande-map.svg)
+
+**[→ Interactive Animated Map](https://codibrahim.github.io/lac-dictee/docs/maps/interactive-map.html)** — World → Europe → Switzerland → Suisse Romande zoom
+
+---
+
 ### 2. Market Opportunity
 
 **Primary segment — Teachers (Suisse Romande):**
