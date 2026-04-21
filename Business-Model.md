@@ -74,9 +74,10 @@
 
 ## Market Map
 
-> Static overview — Suisse Romande highlighted in purple.
+![Swiss Language Regions — Suisse Romande highlighted in green](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Sprachen_CH_2000_EN.svg/1200px-Sprachen_CH_2000_EN.svg.png)
 
-![Suisse Romande Map](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/maps/suisse-romande-map.svg)
+> 🟢 **Green = Suisse Romande** (French-speaking) — LacDictée primary market  
+> Source: [Wikipedia — Languages of Switzerland](https://en.wikipedia.org/wiki/File:Sprachen_CH_2000_EN.svg) · Swiss Federal Statistical Office (FSO), www.bfs.admin.ch
 
 **[→ Interactive Animated Map](https://codibrahim.github.io/lac-dictee/docs/maps/interactive-map.html)** — World → Europe → Switzerland → Suisse Romande zoom
 
