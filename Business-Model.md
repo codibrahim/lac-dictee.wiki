@@ -1,5 +1,49 @@
 # Business Model — LacDictée
 
+## At a Glance
+
+| | |
+|---|---|
+| **Problem** | Teachers spend ~45 min manually correcting one dictation per class |
+| **Solution** | Photo → OCR → Claude AI → instant error report in under 2 min |
+| **Customer** | French-speaking primary school teachers (Romandy + France) |
+| **Market** | 20,000 teachers in Romandy · 710,000 in France |
+| **Revenue** | Freemium: CHF 0 / CHF 9 / CHF 149 per month |
+| **Stage** | MVP (Sprint 1 complete) · Pilot launch May 2026 |
+
+---
+
+## Key Numbers
+
+| Metric | Value |
+|--------|-------|
+| Time saved per class | 43 min/correction |
+| Time saved per teacher/year | ~70 hours |
+| OCR accuracy (Claude Vision) | ~85% |
+| API cost per correction | ~CHF 0.02–0.05 |
+| Gross margin (Pro tier) | ~94% |
+| Target pilot schools (Phase 1) | 5 schools · 50 teachers |
+| MRR at 12 months | CHF 1,347 |
+| MRR at 24 months | CHF 6,580 |
+
+---
+
+## SWOT Summary
+
+| | Strengths 💪 | Weaknesses ⚠️ |
+|---|---|---|
+| **Score** | 22 / 25 | 13 / 25 |
+| **Top item** | Real painful problem, no competitor | French-only at launch |
+
+| | Opportunities 🚀 | Threats 🔴 |
+|---|---|---|
+| **Score** | 21 / 25 | 16 / 25 |
+| **Top item** | 710K teachers in France | School IT procurement is slow |
+
+> Full SWOT with per-item scores → see below.
+
+---
+
 > AI-powered French dictation correction for teachers.
 > Last updated: 2026-04-21
 
