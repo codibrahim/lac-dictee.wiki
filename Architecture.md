@@ -123,7 +123,7 @@ lac-dictee/
 
 ---
 
-## Sprint 3 — System Architecture (HLD)
+## System Architecture: **High Level Design (HLD)**
 
 > Full system: Teacher dashboard · Dictation library · Multi-student · PDF export · Claude Vision OCR
 
