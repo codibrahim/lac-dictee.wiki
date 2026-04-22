@@ -43,10 +43,12 @@
 
 > Full SWOT with per-item scores → see below.
 
+<img width="1536" height="1024" alt="SWOT_analysis" src="https://github.com/user-attachments/assets/84776a1a-122b-4f6b-8711-a99c878b5682" />
+
+
 ---
 
 > AI-powered French dictation correction for teachers.
-> Last updated: 2026-04-21
 
 ---
 
