@@ -39,11 +39,11 @@
 | | Opportunities 🚀 | Threats 🔴 |
 |---|---|---|
 | **Score** | 21 / 25 | 16 / 25 |
-| **Top item** | 710K teachers in France | School IT procurement is slow |
+| **Top item** | 870K teachers in France | School IT procurement is slow |
 
 > Full SWOT with per-item scores → see below.
 
-<img width="1536" height="1024" alt="SWOT_analysis" src="https://github.com/user-attachments/assets/84776a1a-122b-4f6b-8711-a99c878b5682" />
+<img width="800" alt="SWOT_analysis" src="https://github.com/user-attachments/assets/84776a1a-122b-4f6b-8711-a99c878b5682" />
 
 
 ---
@@ -76,15 +76,12 @@
 
 ## Market Map
 
-![Swiss Language Regions — Suisse Romande highlighted in green](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Sprachen_CH_2000_EN.svg/1200px-Sprachen_CH_2000_EN.svg.png)
+<img width="800" alt="Swiss language regions — Suisse Romande (green) is LacDictée primary market" src="https://github.com/user-attachments/assets/98475f6e-a78a-453a-a614-794df7e9363c" />
 
 > 🟢 **Green = Suisse Romande** (French-speaking) — LacDictée primary market  
-
-<img width="1920" height="1159" alt="Sprachen_CH_2000_EN" src="https://github.com/user-attachments/assets/98475f6e-a78a-453a-a614-794df7e9363c" />
-
 > Source: [Wikipedia — Languages of Switzerland](https://en.wikipedia.org/wiki/File:Sprachen_CH_2000_EN.svg) · Swiss Federal Statistical Office (FSO), www.bfs.admin.ch
 
-**[→ Interactive Animated Map](https://codibrahim.github.io/lac-dictee/docs/maps/interactive-map.html)** — World → Europe → Switzerland → Suisse Romande zoom
+![Suisse Romande animated market zoom — World → Europe → Switzerland → Suisse Romande](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/maps/suisse-romande-animation.gif)
 
 ---
 
@@ -229,7 +226,7 @@ Scores: 1 (weak) → 5 (strong)
 | # | Opportunity | Score | Evidence |
 |---|-------------|-------|---------|
 | O1 | Digital transformation push in Swiss schools post-2023 | 5 | Federal digitalization strategy |
-| O2 | 710,000 French teachers in France — large expansion market | 5 | French Ministry of Education data |
+| O2 | ~870,000 teachers in France's public education — large expansion market | 5 | [French MEN, 2022–2023](https://www.education.gouv.fr/les-enseignants-en-france-97720) |
 | O3 | Anthropic startup credits program | 4 | Up to $5,000 API credits available |
 | O4 | Integration with school management platforms (EduLog, etc.) | 3 | API-first architecture makes this feasible |
 | O5 | Government procurement cycles favor Swiss-made edtech | 4 | Swiss data residency preference |
