@@ -77,6 +77,9 @@
 ![Swiss Language Regions — Suisse Romande highlighted in green](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Sprachen_CH_2000_EN.svg/1200px-Sprachen_CH_2000_EN.svg.png)
 
 > 🟢 **Green = Suisse Romande** (French-speaking) — LacDictée primary market  
+
+<img width="1920" height="1159" alt="Sprachen_CH_2000_EN" src="https://github.com/user-attachments/assets/98475f6e-a78a-453a-a614-794df7e9363c" />
+
 > Source: [Wikipedia — Languages of Switzerland](https://en.wikipedia.org/wiki/File:Sprachen_CH_2000_EN.svg) · Swiss Federal Statistical Office (FSO), www.bfs.admin.ch
 
 **[→ Interactive Animated Map](https://codibrahim.github.io/lac-dictee/docs/maps/interactive-map.html)** — World → Europe → Switzerland → Suisse Romande zoom
