@@ -60,20 +60,20 @@ A teacher should be able to:
 
 ### Baseline (Powercoders Required)
 
-- [ ] LLM performs a task standard code cannot do (Claude classifies + explains French errors)
-- [ ] Persistence: correction sessions saved to JSON / SQLite
-- [ ] Security: all credentials in `.env`, never committed
-- [ ] Documentation: professional README with setup instructions
-- [ ] Stability: Happy Path works 100% during live demo
+- [x] LLM performs a task standard code cannot do (Claude classifies + explains French errors)
+- [x] Persistence: correction sessions saved to SQLite
+- [x] Security: all credentials in `.env`, never committed
+- [x] Documentation: professional README with setup instructions
+- [ ] Stability: Happy Path works 100% during live demo *(to verify at demo)*
 
 ### Extended (Ibrahim's additions)
 
-- [ ] French accent errors detected separately (`accent` error type)
-- [ ] Error report downloadable as PDF
-- [ ] CI passes on GitHub Actions
-- [ ] Triage Log documents at least 3 real bugs
-- [ ] Pitch tells an impact story: "Teachers save X hours/week"
-- [ ] No PII stored — student names optional, photos not persisted
+- [x] French accent errors detected separately (`accent` error type)
+- [x] Error report downloadable as PDF
+- [x] CI passes on GitHub Actions
+- [ ] Triage Log documents at least 3 real bugs *(Sprint 2)*
+- [ ] Pitch tells an impact story: "Teachers save X hours/week" *(Sprint 3)*
+- [x] No PII stored — student names optional, photos not persisted
 
 ### Progress
 
@@ -83,8 +83,11 @@ A teacher should be able to:
 | OCR image upload | Sprint 1 | ✅ Done |
 | Claude correction engine | Sprint 1 | ✅ Done |
 | Error report UI | Sprint 1 | ✅ Done |
-| PDF export | Sprint 2 | ⏳ Planned |
-| Persistence (SQLite) | Sprint 2 | ⏳ Planned |
+| Visual error annotation | Sprint 1 | ✅ Done (bonus) |
+| PDF export | Sprint 1 | ✅ Done (bonus) |
+| Persistence (SQLite) | Sprint 1 | ✅ Done (bonus) |
+| CI pipeline | Sprint 1 | ✅ Done (bonus) |
+| Free AI fallbacks | Sprint 1 | ✅ Done (bonus) |
 | Triage Log | Sprint 2 | ⏳ Planned |
 | Teacher dashboard | Sprint 3 | ⏳ Planned |
 | Final pitch deck | Sprint 3 | ⏳ Planned |
