@@ -19,7 +19,7 @@
 | 7 | Falcon-OCR | 80.3 |
 | — | pytesseract (est.) | ~55–65 |
 
-<img width="1000" height="778" alt="OCR_model_huggingface" src="https://github.com/user-attachments/assets/6f585f99-2903-4d7c-9665-c1478a2750f8" />
+<img width="1000" height="778" alt="OCR_model_huggingface" src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/research/OCR_model_huggingface.png" />
 
 Source: [Benchmark Leaderboard Race](https://huggingface.co/spaces/davanstrien/benchmark-race)
 

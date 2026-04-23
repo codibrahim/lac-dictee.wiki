@@ -1,6 +1,6 @@
 # Git Workflow
 
-<img width="800" height="937" alt="GitWorkflowAnimation" src="https://github.com/user-attachments/assets/20d0dabf-8ee0-4f6d-870b-08a343d543a3" />
+<img width="800" height="937" alt="GitWorkflowAnimation" src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/maps/GitWorkflowAnimation.gif" />
 
 ## Branch Strategy
 

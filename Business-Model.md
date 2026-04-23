@@ -43,7 +43,7 @@
 
 > Full SWOT with per-item scores → see below.
 
-<img width="800" alt="SWOT_analysis" src="https://github.com/user-attachments/assets/84776a1a-122b-4f6b-8711-a99c878b5682" />
+<img width="800" alt="SWOT_analysis" src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/research/SWOT_analysis.png" />
 
 
 ---
@@ -76,7 +76,7 @@
 
 ## Market Map
 
-<img width="800" alt="Swiss language regions — Suisse Romande (green) is LacDictée primary market" src="https://github.com/user-attachments/assets/98475f6e-a78a-453a-a614-794df7e9363c" />
+<img width="800" alt="Swiss language regions — Suisse Romande (green) is LacDictée primary market" src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/maps/Sprachen_CH_2000_EN.png" />
 
 > 🟢 **Green = Suisse Romande** (French-speaking) — LacDictée primary market  
 > Source: [Wikipedia — Languages of Switzerland](https://en.wikipedia.org/wiki/File:Sprachen_CH_2000_EN.svg) · Swiss Federal Statistical Office (FSO), www.bfs.admin.ch
