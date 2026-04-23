@@ -37,6 +37,7 @@ System flow, model selection, sprint roadmap, security model — all in one visu
 - [Classroom & Sprint](Classroom-Sprint)
 - [Setup Guide](Setup-Guide)
 - [Workflow](Workflow)
+- [Data Pipeline & Security](Data-Pipeline)
 - [Team Setup](Team-Setup)
 - [Business Model](Business-Model)
 - [Deliverables](Deliverables)
