@@ -151,41 +151,13 @@
 
 ---
 
-## Pitch Deck — 3 Slides
+## Pitch Deck
 
-### Slide 1 — Problem & Solution
+**[Download: LacDictee_MVP_Pitch_Deck.pptx](https://github.com/codibrahim/lac-dictee/raw/main/docs/LacDictee_MVP_Pitch_Deck.pptx)**
 
-> *"LacDictee is an AI-powered tool that helps French teachers automatically correct handwritten dictée exercises.
-> Teachers currently spend hours doing this manually — our goal is to reduce that to just a few minutes."*
+3 slides — Problem & Solution · Business Model · SWOT Analysis
 
-- **Problem:** Time-consuming manual correction
-- **Solution:** AI automation (OCR + LLM)
-- **Impact:** Up to 90% time saved
-
----
-
-### Slide 2 — Business Model
-
-> *"We target French teachers and language schools.
-> We reach them through communities and direct outreach.
-> Our model is freemium with subscription plans.
-> The key value is saving time while improving consistency."*
-
-- **Customer:** French teachers, schools, tutors
-- **Market:** EdTech + Language Learning
-- **Revenue:** Freemium + subscription
-- **Go-to-market:** Teacher communities, direct outreach
-
----
-
-### Slide 3 — SWOT
-
-> *"Our strength is solving a real problem with AI.
-> Our biggest challenge is handwriting accuracy.
-> But the opportunity is huge with growing AI in education.
-> And we must stay aware of competition and privacy concerns."*
-
-See [SWOT diagram above](#swot-analysis).
+To regenerate: `python3 docs/make_pitch_deck.py`
 
 ---
 
