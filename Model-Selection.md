@@ -4,6 +4,34 @@
 
 ---
 
+## Active Model Stack
+
+### OCR — Handwriting → Text
+
+| Priority | Model | Provider | How | Cost | Status |
+|---|---|---|---|---|---|
+| 1 | **Claude Vision** `claude-haiku-4-5` | Anthropic API | Cloud | Paid | ⏭️ Sprint 2 — best for real handwriting |
+| 2 | **Infinity-Parser-7B** | HuggingFace Space | Cloud | Free | ✅ Demo — primary OCR |
+| 3 | **Tesseract** | Local | On-device | Free | ✅ Last resort fallback |
+
+### Correction — Errors + Grade
+
+| Priority | Model | Provider | How | Cost | Status |
+|---|---|---|---|---|---|
+| 1 | **Claude Sonnet 4.6** `claude-sonnet-4-6` | Anthropic API | Cloud | Paid | ⏭️ Sprint 2 — highest accuracy |
+| 2 | **Llama 3.3 70B** `llama-3.3-70b-versatile` | Groq API | Cloud | Free | ✅ Demo — primary correction |
+| 3 | **Mistral** | Ollama | On-device | Free | ✅ Offline / dev only |
+| 4 | **Gemma-2-9B** | HuggingFace Space | Cloud | Free | ✅ Last resort fallback |
+
+### Flows
+
+| Stage | OCR | Correction |
+|---|---|---|
+| **Demo (Sprint 1)** | Infinity-Parser-7B | Groq Llama 3.3 70B |
+| **Production (Sprint 2+)** | Claude Vision | Claude Sonnet 4.6 |
+
+---
+
 ## OCR
 
 **Current:** pytesseract (Sprint 1)  
