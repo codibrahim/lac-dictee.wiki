@@ -31,6 +31,7 @@ System flow, model selection, sprint roadmap, security model — all in one visu
 
 ## Pages
 
+- [Architecture Defense — All Deliverables](Architecture-Defense)
 - [MVP — Business Plan & Pitch Deck](MVP)
 - [Architecture](Architecture)
 - [Model Selection](Model-Selection)
