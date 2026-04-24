@@ -104,39 +104,41 @@ A teacher uploads one photo and one reference text — and receives a complete c
 
 ## 5. Technical Blueprint
 
-```
-INPUT
-  ├── Student handwriting photo (JPG/PNG)
-  └── Reference text (typed / PDF / TXT upload)
-         │
-         ▼
-PROCESS — Step 1: OCR
-  ├── Claude Vision (claude-haiku-4-5)   ← primary, best for handwriting
-  ├── Infinity-Parser-7B (HuggingFace)   ← free fallback
-  └── Tesseract (local)                  ← last resort
-         │
-         ▼  student_text (string)
-PROCESS — Step 2: AI Correction
-  └── Claude API (claude-sonnet-4-6)
-        · System prompt: French teacher persona
-        · Input: student_text + correct_text
-        · Output: JSON { errors[], score, feedback }
-         │
-         ▼
-PROCESS — Step 3: Report Generation
-  ├── Error list (wrong → correct, type, explanation)
-  ├── Score (0–100, weighted by error severity)
-  ├── Visual markup (red/green word annotation)
-  └── PDF export (fpdf2)
-         │
-         ▼
-OUTPUT
-  ├── On-screen error report (Streamlit)
-  ├── Downloadable PDF
-  └── SQLite history (student name + date + score)
+```mermaid
+flowchart TD
+    A1([📷 Student photo\nJPG / PNG]) --> OCR
+    A2([📄 Reference text\nType / PDF / TXT]) --> CORR
+
+    subgraph OCR ["⚙️ STEP 1 — OCR  (handwriting → text)"]
+        direction TB
+        O1["Claude Vision\nclaude-haiku-4-5\n★ primary"] -->|fails| O2["Infinity-Parser-7B\nHuggingFace Space\n★ free fallback"]
+        O2 -->|fails| O3["Tesseract\nlocal\n★ last resort"]
+    end
+
+    OCR -->|student_text| CORR
+
+    subgraph CORR ["⚙️ STEP 2 — AI Correction  (Claude)"]
+        direction TB
+        C1["claude-sonnet-4-6\nFrench teacher system prompt\nstudent_text vs correct_text"]
+        C1 --> C2["JSON output\nerrors · score · feedback"]
+    end
+
+    CORR --> REPORT
+
+    subgraph REPORT ["⚙️ STEP 3 — Report Generation"]
+        direction TB
+        R1["Error list\nwrong → correct · type · explanation"]
+        R2["Score  0–100\nweighted by error severity"]
+        R3["Visual markup\nred / green word annotation"]
+        R4["PDF export\nfpdf2"]
+    end
+
+    REPORT --> B1([🖥️ On-screen report\nStreamlit])
+    REPORT --> B2([📥 Downloadable PDF])
+    REPORT --> B3([🗄️ SQLite history\nstudent · date · score])
 ```
 
-**Stack:** Python 3.11 · Streamlit · Claude API · pytesseract · PyMuPDF · fpdf2 · SQLite
+**Stack:** Python 3.11 · Streamlit · Claude API (Haiku + Sonnet) · pytesseract · PyMuPDF · fpdf2 · SQLite
 
 ---
 
