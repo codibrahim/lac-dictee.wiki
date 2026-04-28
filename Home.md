@@ -1,11 +1,9 @@
 <h1 align="center">LacDictée Wiki</h1>
+Welcome to the LacDictée project documentation.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/logo/LacDicteeLogo.png" width="380" alt="LacDictée"/>
 </p>
-
-Welcome to the LacDictée project documentation.
-
 ## What is LacDictée?
 
 LacDictée automates French dictation (dictée) correction for teachers. Instead of manually checking each student's handwritten work, the teacher uploads a photo — the system reads it with OCR and uses Claude AI to generate a detailed error report.
