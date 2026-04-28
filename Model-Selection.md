@@ -30,6 +30,10 @@
 | **Demo (Sprint 1)** | Infinity-Parser-7B | Groq Llama 3.3 70B |
 | **Production (Sprint 2+)** | Claude Vision | Claude Sonnet 4.6 |
 
+![Model Selection](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/research/ModelSelection.png)
+
+![OCR Models](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/research/OCR_model_huggingface.png)
+
 ---
 
 ## OCR

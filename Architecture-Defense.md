@@ -45,6 +45,8 @@ A teacher uploads one photo and one reference text — and receives a complete c
 | **Key Metrics** | Time saved per session · Error detection recall · Teacher retention · Corrections per month |
 | **Unfair Advantage** | Claude Vision handles real handwriting better than Tesseract. French-specific prompt engineering tuned for school-level grammar. |
 
+![Lean Canvas](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/presentation/LeanCanvas_BusinessModel.png)
+
 ---
 
 ## 3. User Empathy Map
@@ -93,6 +95,8 @@ A teacher uploads one photo and one reference text — and receives a complete c
     track student          · Digital history
     progress over time    · 80–90% time saved
 ```
+
+![Empathy Map](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/presentation/UserEmpatyMap_LacDictee.png)
 
 ---
 
@@ -168,5 +172,9 @@ flowchart TD
 1. **Problem & Solution** — "2 hours → 2 minutes"
 2. **Business Model** — Customers, market, revenue, go-to-market
 3. **SWOT Analysis** — Honest view of strengths, gaps, and opportunities
+
+![SWOT Analysis](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/research/SWOT_analysis.png)
+
+![Model Selection](https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/research/ModelSelection.png)
 
 → Full business context: [MVP](MVP) wiki page
