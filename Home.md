@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/presentation/1stdemo_animation.gif" width="700" alt="LacDictée Demo"/>
+  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/presentation/demo_animation.gif" width="700" alt="LacDictée Demo"/>
 </p>
 
 Welcome to the LacDictée project documentation.
