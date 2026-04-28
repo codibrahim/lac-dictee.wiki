@@ -166,7 +166,7 @@ flowchart TD
 
 ## 7. Pitch Deck
 
-**[Download PPTX](https://github.com/codibrahim/lac-dictee/raw/main/docs/LacDictee_MVP_Pitch_Deck.pptx)** · **[Download PDF](https://github.com/codibrahim/lac-dictee/raw/main/docs/LacDictee_MVP_Pitch_Deck.pdf)**
+**[Download PDF](https://github.com/codibrahim/lac-dictee/raw/main/docs/presentation/Problem%20Statement_LacDictee.pdf)**
 
 3 slides:
 1. **Problem & Solution** — "2 hours → 2 minutes"

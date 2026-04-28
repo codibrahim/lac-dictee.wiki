@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/logo/Logo_LacDictee_transparent.png" width="180" alt="LacDictée"/>
+  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/logo/LacDicteeLogo.png" width="220" alt="LacDictée"/>
 </p>
 
 <h1 align="center">LacDictée Wiki</h1>
