@@ -1,9 +1,14 @@
-<h1 align="center">LacDictée Wiki</h1>
-Welcome to the LacDictée project documentation.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/logo/LacDicteeLogo.png" width="220" alt="LacDictée"/>
+</p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/logo/LacDicteeLogo.png" width="380" alt="LacDictée"/>
+  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/presentation/1stdemo_animation.gif" width="700" alt="LacDictée Demo"/>
 </p>
+
+<h1 align="center">LacDictée Wiki</h1>
+
+Welcome to the LacDictée project documentation.
 
 ## What is LacDictée?
 
