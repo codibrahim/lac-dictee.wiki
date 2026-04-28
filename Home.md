@@ -1,8 +1,9 @@
+<h1 align="center">LacDictée Wiki</h1>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/logo/LacDicteeLogo.png" width="220" alt="LacDictée"/>
+  <img src="https://raw.githubusercontent.com/codibrahim/lac-dictee/main/docs/logo/LacDicteeLogo.png" width="440" alt="LacDictée"/>
 </p>
 
-<h1 align="center">LacDictée Wiki</h1>
 <p align="center"><em>AI-powered French dictation correction for teachers</em></p>
 
 # LacDictée Wiki
